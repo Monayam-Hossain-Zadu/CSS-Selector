@@ -1,0 +1,35 @@
+h1 {
+    color: red;
+    font-size: 50px;
+}
+
+.my_class{
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+h2.center {
+    font-size: 60px;
+    color: yellowgreen;
+  }
+
+#my_id{
+    color: green;
+    font-size: 30px;
+    font-style: italic;
+}
+
+#my_id2{
+    color: green;
+    font-size: 30px;
+    font-style: italic;
+}
+
+h6,p{
+    color: brown;
+}
+
+*{
+    text-align: center;
+}
